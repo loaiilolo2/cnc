@@ -1,0 +1,2 @@
+# cnc
+Zakhrafa-CNC-Platform
